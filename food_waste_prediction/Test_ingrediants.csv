@@ -1,0 +1,274 @@
+﻿Date,Ingredient,Purchased_Qty_kg,Quantity_Used,Is_Weekend,Weather,Holiday
+10/1/2024,Flour,143.19,115.81,1,Partly Cloudy,No
+10/1/2024,Sugar,6.35,5.62,0,Cloudy,No
+10/1/2024,Cooking Oil,21.2,19.58,1,Cloudy,No
+10/3/2024,Butter,4.06,3.34,0,Rainy,No
+10/3/2024,Onions,43.43,37.31,0,Rainy,No
+10/3/2024,Cooking Oil,22.54,20.57,0,Sunny,Yes
+10/4/2024,Butter,7.53,6.48,0,Partly Cloudy,No
+10/4/2024,Rice,57.74,51.25,0,Sunny,No
+10/4/2024,Tomatoes,93.29,87.94,1,Foggy,No
+10/5/2024,Tomatoes,75.39,58.74,0,Sunny,No
+10/5/2024,Tomatoes,49.06,46.12,0,Sunny,No
+10/5/2024,Salt,18.41,16.22,1,Rainy,No
+10/6/2024,Flour,58.74,53.16,0,Rainy,No
+10/6/2024,Coriander,1.49,1.25,1,Rainy,No
+10/6/2024,Garlic,5.69,5.12,1,Sunny,Yes
+10/7/2024,Sugar,10,8.66,1,Rainy,No
+10/7/2024,Milk,47.42,36.46,0,Sunny,No
+10/7/2024,Butter,7.47,5.51,0,Sunny,No
+10/8/2024,Flour,97.91,78.39,0,Sunny,No
+10/8/2024,Rice,63.05,45.24,0,Sunny,No
+10/8/2024,Butter,6.14,5.8,0,Sunny,No
+10/9/2024,Cooking Oil,6.54,5.02,0,Partly Cloudy,No
+10/9/2024,Coriander,1.26,1.09,1,Sunny,Yes
+10/9/2024,Sugar,19.34,15.23,0,Sunny,No
+10/10/2024,Potatoes,99.16,81.65,0,Rainy,No
+10/10/2024,Spices Mix,2.37,2.18,0,Rainy,No
+10/10/2024,Chilli Powder,0.83,0.59,0,Rainy,Yes
+10/11/2024,Tomatoes,49.2,41.47,0,Partly Cloudy,No
+10/11/2024,Yogurt,19.95,16.58,0,Foggy,No
+10/11/2024,Flour,194.57,177.14,0,Rainy,Yes
+10/12/2024,Milk,38.97,34.07,0,Sunny,No
+10/12/2024,Garlic,7.93,6.63,0,Foggy,No
+10/12/2024,Tomatoes,80.07,75.04,0,Cloudy,No
+10/13/2024,Cooking Oil,22.44,19.31,0,Sunny,No
+10/13/2024,Potatoes,87.8,78.18,0,Foggy,No
+10/13/2024,Butter,14.65,10.95,1,Cloudy,No
+10/14/2024,Ginger,3.98,3.13,0,Cloudy,No
+10/14/2024,Yogurt,10.36,8.17,0,Partly Cloudy,No
+10/14/2024,Garlic,4.48,4.15,0,Cloudy,No
+10/15/2024,Chilli Powder,0.72,0.66,0,Rainy,No
+10/15/2024,Chilli Powder,1.47,1.03,0,Foggy,No
+10/15/2024,Spices Mix,5.63,4.98,1,Sunny,No
+10/16/2024,Milk,19.57,17.99,0,Foggy,No
+10/16/2024,Ginger,3.5,2.79,0,Sunny,No
+10/16/2024,Sugar,11.51,8.67,0,Foggy,No
+10/17/2024,Garlic,7.33,6.9,1,Partly Cloudy,No
+10/17/2024,Paneer,19.22,18.26,0,Rainy,No
+10/17/2024,Yogurt,12.53,11.57,0,Rainy,Yes
+10/18/2024,Yogurt,14.17,11.92,0,Rainy,Yes
+10/18/2024,Flour,74.53,52.92,0,Sunny,No
+10/18/2024,Cooking Oil,10.74,8.08,1,Foggy,No
+10/19/2024,Rice,82.34,61.12,0,Rainy,No
+10/19/2024,Milk,29.38,27.21,0,Rainy,No
+10/19/2024,Garlic,3.08,2.8,0,Rainy,Yes
+10/20/2024,Chicken,35.32,32.46,0,Sunny,No
+10/20/2024,Yogurt,12.8,10.24,0,Cloudy,No
+10/20/2024,Tomatoes,62.79,56.54,0,Foggy,No
+10/21/2024,Paneer,20.88,15.04,0,Foggy,No
+10/21/2024,Potatoes,125.7,99.74,0,Foggy,No
+10/21/2024,Onions,56.77,41.53,0,Sunny,No
+10/22/2024,Spices Mix,9.63,8.21,0,Foggy,No
+10/22/2024,Flour,103.25,89.68,1,Rainy,No
+10/22/2024,Chilli Powder,0.77,0.7,0,Sunny,No
+10/23/2024,Coriander,1.23,1.1,0,Rainy,No
+10/23/2024,Garlic,3.5,2.93,0,Rainy,No
+10/23/2024,Milk,26.75,20,0,Sunny,No
+10/24/2024,Chilli Powder,1.8,1.43,1,Foggy,No
+10/24/2024,Rice,102.73,79.96,0,Cloudy,No
+10/24/2024,Chicken,34.61,24.52,1,Cloudy,No
+10/25/2024,Salt,10.81,9.67,0,Cloudy,No
+10/25/2024,Yogurt,9.82,7.14,1,Foggy,No
+10/25/2024,Spices Mix,9.19,6.69,0,Rainy,No
+10/26/2024,Milk,17.12,15.29,0,Sunny,No
+10/26/2024,Spices Mix,5.63,4.81,1,Cloudy,No
+10/26/2024,Coriander,2.82,2.5,0,Rainy,Yes
+10/27/2024,Coriander,2.38,1.78,0,Partly Cloudy,No
+10/27/2024,Chicken,11.64,8.44,0,Cloudy,No
+10/27/2024,Butter,9.02,7.37,1,Partly Cloudy,No
+10/28/2024,Flour,148.69,127.92,1,Partly Cloudy,No
+10/28/2024,Chilli Powder,0.73,0.62,1,Partly Cloudy,No
+10/28/2024,Garlic,2.84,2.67,0,Rainy,No
+10/29/2024,Paneer,28.35,23.19,0,Sunny,No
+10/29/2024,Yogurt,19.26,16.95,0,Sunny,No
+10/29/2024,Yogurt,8.89,6.44,1,Rainy,No
+10/30/2024,Spices Mix,3.9,2.73,1,Foggy,No
+10/30/2024,Yogurt,5.04,4,1,Rainy,No
+10/30/2024,Tomatoes,34.94,28.72,0,Foggy,No
+10/31/2024,Milk,42.63,29.84,1,Sunny,No
+10/31/2024,Coriander,0.74,0.66,1,Foggy,No
+10/31/2024,Flour,112.42,104.2,0,Cloudy,No
+11/1/2024,Cooking Oil,17.48,13.55,0,Sunny,No
+11/1/2024,Chilli Powder,1.82,1.66,0,Cloudy,No
+11/1/2024,Onions,97.54,82.44,1,Foggy,No
+11/2/2024,Milk,45.01,35.16,1,Cloudy,No
+11/2/2024,Cooking Oil,24.02,20.61,0,Rainy,No
+11/2/2024,Spices Mix,8.5,7.68,0,Cloudy,No
+11/3/2024,Butter,9.12,6.75,0,Cloudy,No
+11/3/2024,Onions,71.59,64.69,1,Cloudy,No
+11/3/2024,Flour,199.39,159,0,Sunny,No
+11/4/2024,Paneer,18.15,16.31,0,Partly Cloudy,Yes
+11/4/2024,Milk,38.97,35.89,0,Partly Cloudy,Yes
+11/4/2024,Chilli Powder,1.2,0.92,1,Cloudy,No
+11/5/2024,Garlic,4.36,3.18,0,Cloudy,No
+11/5/2024,Milk,17.88,13.85,1,Partly Cloudy,No
+11/5/2024,Chilli Powder,0.89,0.7,0,Foggy,No
+11/6/2024,Chicken,18.47,13.72,0,Foggy,No
+11/6/2024,Rice,131.13,92.18,1,Sunny,No
+11/6/2024,Potatoes,116.66,95.34,0,Rainy,No
+11/7/2024,Tomatoes,22.92,19.62,1,Partly Cloudy,No
+11/7/2024,Butter,14.04,12.83,0,Sunny,No
+11/7/2024,Cooking Oil,24.03,20.84,1,Sunny,No
+11/8/2024,Flour,193,155.66,0,Partly Cloudy,No
+11/8/2024,Tomatoes,92.01,68.51,0,Sunny,No
+11/8/2024,Garlic,2.78,2.25,0,Cloudy,No
+11/9/2024,Chilli Powder,0.88,0.63,0,Cloudy,No
+11/9/2024,Paneer,13.86,11.75,1,Partly Cloudy,No
+11/9/2024,Onions,62.8,44.32,1,Rainy,No
+11/10/2024,Rice,176.42,164.5,0,Sunny,No
+11/10/2024,Tomatoes,90.81,78.57,0,Sunny,No
+11/10/2024,Tomatoes,26.75,21.42,0,Partly Cloudy,No
+11/11/2024,Yogurt,12.01,9.76,0,Partly Cloudy,No
+11/11/2024,Rice,68.38,53.78,0,Foggy,No
+11/11/2024,Butter,11.02,8.19,0,Partly Cloudy,No
+11/12/2024,Salt,13.26,10.93,0,Rainy,No
+11/12/2024,Ginger,2,1.86,0,Sunny,No
+11/12/2024,Chicken,40.9,28.8,0,Sunny,No
+11/13/2024,Onions,97.46,70.81,1,Partly Cloudy,No
+11/13/2024,Salt,18.7,15.17,0,Partly Cloudy,No
+11/13/2024,Chilli Powder,1.94,1.43,1,Foggy,No
+11/14/2024,Sugar,9.29,7.41,0,Rainy,No
+11/14/2024,Cooking Oil,7.22,5.1,0,Cloudy,No
+11/14/2024,Onions,91.33,78.59,0,Sunny,No
+11/15/2024,Garlic,7.4,5.19,1,Partly Cloudy,No
+11/15/2024,Flour,84.48,80.25,1,Sunny,Yes
+11/15/2024,Rice,161.41,123.11,0,Partly Cloudy,No
+11/16/2024,Tomatoes,40.9,29.95,1,Sunny,No
+11/16/2024,Chilli Powder,1.96,1.75,0,Cloudy,No
+11/16/2024,Garlic,3.08,2.85,0,Sunny,No
+11/17/2024,Paneer,29.71,23.61,0,Partly Cloudy,No
+11/17/2024,Rice,102.33,77.29,0,Partly Cloudy,No
+11/17/2024,Butter,9.94,9.15,0,Rainy,No
+11/18/2024,Yogurt,9.04,7.6,0,Rainy,No
+11/18/2024,Onions,58.79,54.59,0,Sunny,No
+11/18/2024,Garlic,2.31,1.78,1,Cloudy,No
+11/19/2024,Sugar,10.76,9.55,1,Partly Cloudy,No
+11/19/2024,Flour,58.81,53.68,0,Sunny,No
+11/19/2024,Milk,25.6,23.37,1,Cloudy,No
+11/20/2024,Rice,153.56,137.87,0,Sunny,No
+11/20/2024,Chicken,37.37,34.58,1,Sunny,No
+11/20/2024,Chicken,27.41,21.57,0,Partly Cloudy,No
+11/21/2024,Chilli Powder,1.42,1.32,1,Partly Cloudy,No
+11/21/2024,Chicken,22.11,16.39,1,Foggy,No
+11/21/2024,Butter,13.04,9.13,1,Rainy,No
+11/22/2024,Rice,176.91,157.63,0,Sunny,Yes
+11/22/2024,Spices Mix,6.69,5.44,0,Partly Cloudy,No
+11/22/2024,Coriander,1.51,1.2,0,Partly Cloudy,No
+11/23/2024,Chicken,36.81,33.7,1,Sunny,No
+11/23/2024,Coriander,2.39,1.74,0,Rainy,No
+11/23/2024,Chilli Powder,1.12,0.9,0,Cloudy,No
+11/24/2024,Paneer,22.07,19.86,1,Rainy,No
+11/24/2024,Butter,11.04,9.99,1,Sunny,No
+11/24/2024,Milk,17.45,12.58,0,Rainy,No
+11/25/2024,Onions,101.63,93.01,0,Foggy,No
+11/25/2024,Chicken,18.38,14.26,0,Cloudy,No
+11/25/2024,Onions,94.3,76.61,0,Cloudy,No
+11/26/2024,Coriander,1.87,1.55,0,Sunny,No
+11/26/2024,Yogurt,19.36,15.13,0,Partly Cloudy,No
+11/26/2024,Chilli Powder,0.76,0.6,0,Partly Cloudy,No
+11/27/2024,Cooking Oil,17.4,13.23,0,Cloudy,No
+11/27/2024,Ginger,1.34,1.24,0,Cloudy,No
+11/27/2024,Potatoes,141.05,113.36,0,Rainy,No
+11/28/2024,Paneer,20.16,16.81,0,Partly Cloudy,No
+11/28/2024,Tomatoes,52.22,39.31,0,Foggy,No
+11/28/2024,Milk,35.15,32.11,0,Foggy,Yes
+11/29/2024,Salt,17.88,16.3,0,Cloudy,No
+11/29/2024,Salt,18.3,16.9,0,Sunny,No
+11/29/2024,Chilli Powder,0.76,0.58,0,Rainy,No
+11/30/2024,Paneer,8.04,5.8,0,Foggy,No
+11/30/2024,Chicken,30.25,25.67,1,Sunny,No
+11/30/2024,Garlic,2.58,2.12,0,Partly Cloudy,Yes
+12/1/2024,Ginger,4.02,2.82,0,Cloudy,No
+12/1/2024,Ginger,3.84,2.79,1,Partly Cloudy,No
+12/1/2024,Spices Mix,2.93,2.24,0,Cloudy,No
+12/2/2024,Chilli Powder,1.13,1.06,0,Foggy,No
+12/2/2024,Onions,67.66,59.82,1,Sunny,No
+12/2/2024,Ginger,1.11,0.98,0,Foggy,No
+12/3/2024,Potatoes,49.25,42.17,0,Cloudy,No
+12/3/2024,Chilli Powder,0.84,0.6,1,Foggy,No
+12/3/2024,Spices Mix,4.03,3.18,0,Partly Cloudy,Yes
+12/4/2024,Butter,2.76,2.38,1,Sunny,No
+12/4/2024,Cooking Oil,22.02,15.83,0,Partly Cloudy,No
+12/4/2024,Coriander,1.94,1.52,0,Partly Cloudy,No
+12/5/2024,Ginger,4.85,4.55,0,Cloudy,No
+12/5/2024,Ginger,3.63,3.41,0,Foggy,No
+12/5/2024,Cooking Oil,17.47,13.05,0,Rainy,No
+12/6/2024,Cooking Oil,18.19,12.91,0,Sunny,No
+12/6/2024,Rice,58.99,48.79,0,Sunny,No
+12/6/2024,Butter,11.62,10.49,0,Sunny,No
+12/7/2024,Butter,9.41,6.97,0,Rainy,No
+12/7/2024,Chilli Powder,0.71,0.55,0,Partly Cloudy,No
+12/7/2024,Milk,21.38,17.74,1,Foggy,No
+12/8/2024,Milk,48.09,44.01,0,Sunny,No
+12/8/2024,Onions,34.65,30,1,Partly Cloudy,No
+12/8/2024,Chicken,34.79,25.36,0,Cloudy,No
+12/9/2024,Cooking Oil,10.17,9.24,0,Sunny,No
+12/9/2024,Garlic,7.01,6.38,0,Rainy,No
+12/9/2024,Paneer,10.24,7.99,0,Sunny,No
+12/10/2024,Garlic,3.17,2.86,0,Cloudy,No
+12/10/2024,Butter,2.17,1.99,0,Sunny,No
+12/10/2024,Ginger,3.26,3.01,1,Partly Cloudy,No
+12/11/2024,Sugar,13.21,9.68,0,Partly Cloudy,Yes
+12/11/2024,Paneer,21.21,17.7,0,Sunny,No
+12/11/2024,Ginger,1.29,1.11,1,Cloudy,No
+12/12/2024,Tomatoes,34.15,29.23,0,Sunny,No
+12/12/2024,Yogurt,14.92,12.98,0,Foggy,Yes
+12/12/2024,Flour,147.67,112.64,0,Foggy,No
+12/13/2024,Salt,11.46,9,1,Sunny,No
+12/13/2024,Garlic,7.08,6.39,1,Rainy,No
+12/13/2024,Chicken,23.02,19.64,0,Sunny,No
+12/14/2024,Salt,11.9,10.94,0,Partly Cloudy,No
+12/14/2024,Potatoes,121.6,85.64,1,Foggy,No
+12/14/2024,Flour,80.57,62.5,0,Partly Cloudy,No
+12/15/2024,Spices Mix,2.42,2.15,0,Rainy,No
+12/15/2024,Milk,44.08,39.67,1,Partly Cloudy,No
+12/15/2024,Chicken,49.65,41.61,1,Rainy,No
+12/16/2024,Chicken,27.37,21.56,0,Rainy,No
+12/16/2024,Yogurt,11.18,8.24,1,Rainy,No
+12/16/2024,Tomatoes,61.2,49.19,1,Foggy,No
+12/17/2024,Flour,130.68,122.1,0,Sunny,No
+12/17/2024,Milk,47.59,44.52,0,Rainy,No
+12/17/2024,Ginger,1.5,1.4,1,Cloudy,No
+12/18/2024,Paneer,17.16,12.8,1,Partly Cloudy,No
+12/18/2024,Butter,12.91,11.07,1,Foggy,No
+12/18/2024,Milk,38.67,30.99,0,Partly Cloudy,No
+12/19/2024,Spices Mix,6.23,4.51,0,Rainy,No
+12/19/2024,Yogurt,5.65,4.77,0,Rainy,No
+12/19/2024,Cooking Oil,5.29,4.58,1,Cloudy,No
+12/20/2024,Milk,39.78,32.9,0,Cloudy,No
+12/20/2024,Potatoes,115.04,100.3,0,Partly Cloudy,No
+12/20/2024,Salt,16.29,13.49,0,Rainy,No
+12/21/2024,Spices Mix,6.93,6.44,0,Foggy,No
+12/21/2024,Rice,194.83,142.27,0,Cloudy,No
+12/21/2024,Potatoes,125.92,116.79,1,Partly Cloudy,No
+12/22/2024,Ginger,3.4,2.6,1,Rainy,No
+12/22/2024,Yogurt,5.75,4.37,0,Sunny,No
+12/22/2024,Flour,122.83,111.18,0,Cloudy,No
+12/23/2024,Onions,41.64,34.6,0,Foggy,No
+12/23/2024,Coriander,1.97,1.7,0,Sunny,No
+12/23/2024,Yogurt,13.65,10.1,0,Foggy,No
+12/24/2024,Chicken,17.63,16.13,1,Rainy,No
+12/24/2024,Potatoes,113.05,104.32,0,Foggy,No
+12/24/2024,Potatoes,107.26,77.11,0,Partly Cloudy,No
+12/25/2024,Ginger,1.01,0.9,0,Sunny,No
+12/25/2024,Potatoes,125.05,99.29,0,Sunny,No
+12/25/2024,Butter,5.52,5.13,1,Cloudy,No
+12/26/2024,Butter,12.1,9.6,1,Partly Cloudy,No
+12/26/2024,Flour,149.83,113,0,Sunny,No
+12/26/2024,Ginger,1.65,1.4,0,Partly Cloudy,No
+12/27/2024,Onions,64.25,52.12,1,Foggy,No
+12/27/2024,Spices Mix,5.95,4.53,1,Rainy,No
+12/27/2024,Chilli Powder,0.55,0.42,0,Sunny,Yes
+12/28/2024,Yogurt,19.04,14.11,1,Sunny,No
+12/28/2024,Salt,19.41,15.36,0,Partly Cloudy,No
+12/28/2024,Tomatoes,61.03,53.72,1,Sunny,Yes
+12/29/2024,Rice,99.57,76.19,0,Foggy,No
+,,,,,,
+,,,,,,
+,,,,,,
+,,,,,,
+,,,,,,
+,,,,,,
+,,,,,,
+,,,,,,
