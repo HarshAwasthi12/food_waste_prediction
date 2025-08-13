@@ -18,7 +18,7 @@ The project also includes a **Streamlit dashboard** for real-time predictions, v
   - About
   - Predictions
   - Ingredients Overview
-  - Contact (EmailJS integration for feedback)
+  - Contact 
   
 ---
 
@@ -36,7 +36,6 @@ The project also includes a **Streamlit dashboard** for real-time predictions, v
 - **Programming:** Python  
 - **Libraries:** Pandas, NumPy, Scikit-learn, Matplotlib, Seaborn, Plotly, Joblib  
 - **Framework:** Streamlit  
-- **Integration:** EmailJS (Contact Form)
 
 ---
 
